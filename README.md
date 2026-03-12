@@ -1,41 +1,41 @@
 <div align="center">
 
-<!-- Animated Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,50:1a1a2e,100:0f3460&height=200&section=header&text=Qudus%20Abdullateef&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Engineer%20%E2%80%94%20Lagos%2C%20Nigeria&descAlignY=58&descSize=18&descColor=a0a0b0&animation=fadeIn" />
+<h1>Abdullateef Abdulqudus</h1>
+<p><strong>Full-Stack Engineer</strong></p>
 
-<!-- Social Badges -->
 <p>
   <a href="https://primyst-solutions.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Agency-Primyst%20Solutions-0f3460?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/Primyst%20Solutions-000000?style=for-the-badge&logoColor=white" />
   </a>
   <a href="https://primyst.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-primyst.vercel.app-1a1a2e?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logoColor=white" />
   </a>
   <a href="https://instagram.com/qudus.26" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@qudus.26-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="mailto:abdullateefqudusleeq@gmail.com">
-    <img src="https://img.shields.io/badge/Email-abdullateefqudusleeq@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=primyst&color=0f3460&style=flat-square&label=Profile+Views" />
+<img src="https://komarev.com/ghpvc/?username=primyst&color=000000&style=flat-square&label=Profile+Views" />
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I'm a frontend and full-stack engineer based in **Nigeria**, building products and client services under the **[Primyst](https://primyst-solutions.vercel.app)** brand.
+I am a full-stack engineer building products and client services under the **[Primyst](https://primyst-solutions.vercel.app)** brand. My work spans bespoke client builds, white-label platforms, and production-grade mobile applications — with a consistent focus on performance, scalability, and design quality.
 
-I specialise in crafting high-quality digital experiences — from bespoke client products to white-label platforms and interactive mobile apps. My work lives at the intersection of clean engineering and intentional design: fast, scalable, and built to last.
+I work primarily with **Next.js, TypeScript, Supabase, TailwindCSS, and Expo**, and operate with a strong bias toward shipping real, polished products.
 
-Currently focused on:
-- 🏗️ **Primyst Commerce** — a white-label e-commerce platform for African businesses
-- 📱 **Mobile-first products** via Expo + Next.js monorepos
-- 🤖 **AI-powered widgets** for lead capture and customer support
-- 🎯 **Bespoke client builds** across food, hospitality, and travel
+**Currently building:**
+
+- **Primyst Commerce** — a white-label e-commerce platform for African businesses
+- **Primyst AI Widgets** — intelligent lead capture and customer support agents
+- **Ember & Smoke** — a commission-free restaurant ordering app for Nigerian operators
+- **Cross-platform monorepos** — shared Next.js + Expo codebases with unified packages
 
 ---
 
@@ -43,38 +43,28 @@ Currently focused on:
 
 <div align="center">
 
-**Frontend**
-
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-
-**Backend & Data**
-
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Tooling & Deployment**
-
 ![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![EAS](https://img.shields.io/badge/EAS%20Build-000020?style=for-the-badge&logo=expo&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
 ---
 
-## Featured Projects
+## Selected Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛍️ Primyst Commerce</h3>
-      <p>A white-label e-commerce platform built as a Bumpa alternative for Nigerian businesses. Features include product & variant management, image uploads, Google OAuth, an admin dashboard with Supabase Realtime order toasts, and a full orders pipeline — all in a clean, deployable package.</p>
+      <h3>Primyst Commerce</h3>
+      <p>A white-label e-commerce platform built as an alternative to Bumpa for Nigerian businesses. Includes product and variant management, image uploads, Google OAuth, an admin dashboard with Supabase Realtime order notifications, and a full orders pipeline.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
@@ -82,8 +72,8 @@ Currently focused on:
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔥 Ember & Smoke</h3>
-      <p>A dark luxury restaurant ordering app demo targeting Nigerian restaurant owners as a commission-free alternative to platforms like Chowdeck. Built with a bold editorial UI and a full mobile-first experience using Expo and Next.js in a shared monorepo.</p>
+      <h3>Ember & Smoke</h3>
+      <p>A dark luxury restaurant ordering app targeting Nigerian restaurant owners as a commission-free alternative to platforms like Chowdeck. Built with a bold editorial UI and a full mobile-first experience across a shared Next.js and Expo monorepo.</p>
       <p>
         <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
         <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
@@ -93,8 +83,8 @@ Currently focused on:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💇 Hairxpert</h3>
-      <p>A luxury salon booking platform with a dark editorial design, Google OAuth, a multi-step booking wizard, and a 7-file admin system. Features Supabase Realtime, Resend email notifications, browser push notifications, and email whitelist access control.</p>
+      <h3>Hairxpert</h3>
+      <p>A luxury salon booking platform with a dark editorial design, Google OAuth, a multi-step booking wizard, and a full admin system. Features Supabase Realtime, Resend email notifications, browser push notifications, and email whitelist access control.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
@@ -102,8 +92,8 @@ Currently focused on:
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Primyst AI Widget</h3>
-      <p>An AI-powered lead capture and customer support agent with keyword-matching intelligence, inline lead capture cards, and real-time sidebar updates. Also includes a scripted travel support widget for Al-Qudus Travels with package browsing, quote calculation, and consultation booking.</p>
+      <h3>Primyst AI Widget</h3>
+      <p>An AI-powered lead capture and customer support agent with keyword-matching intelligence, inline lead capture cards, and real-time sidebar updates. Includes a scripted travel support widget with package browsing, quote calculation, and consultation booking.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
@@ -119,29 +109,24 @@ Currently focused on:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=primyst&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=primyst&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=primyst&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=a0a0a0&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=primyst&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=a0a0a0&langs_count=8" />
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=primyst&theme=tokyonight&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=ff6b35&currStreakLabel=58a6ff" />
+<br/>
 
-</div>
-
----
-
-## Let's Work Together
-
-I'm available for **freelance projects**, **agency partnerships**, and **contract work** — especially if you're building something ambitious in the African tech space or need a reliable engineering partner for client delivery.
-
-<div align="center">
-
-[![Agency](https://img.shields.io/badge/Hire%20via%20Primyst%20Solutions-0f3460?style=for-the-badge&logoColor=white)](https://primyst-solutions.vercel.app)
-[![Email](https://img.shields.io/badge/Send%20a%20Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullateefqudusleeq@gmail.com)
-[![Instagram](https://img.shields.io/badge/Follow%20on%20Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/qudus.26)
+<img width="65%" src="https://streak-stats.demolab.com?user=primyst&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" />
 
 </div>
 
 ---
 
+## Work Together
+
+Available for freelance projects, agency partnerships, and contract engagements — particularly for teams building ambitious products in the African tech space or requiring a reliable engineering partner for client delivery.
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:1a1a2e,100:0f0f0f&height=100&section=footer" />
+
+[![Primyst Solutions](https://img.shields.io/badge/Hire%20via%20Primyst%20Solutions-000000?style=for-the-badge)](https://primyst-solutions.vercel.app)
+[![Email](https://img.shields.io/badge/Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullateefqudusleeq@gmail.com)
+
 </div>
