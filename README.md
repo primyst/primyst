@@ -26,7 +26,7 @@
 
 ## About
 
-Full-stack developer building websites, web apps, and mobile applications — and expanding into AI/ML. I run **[Primyst Solutions](https://primyst-solutions.vercel.app)**, a web development agency serving businesses that need serious engineering, not templates.
+Full-stack developer building websites, web apps, and mobile applications — and expanding into AI/ML. I run **[Primyst Solutions](https://primyst-solutions.vercel.app)**, a web and app development agency serving businesses that need serious engineering.
 
 ---
 
