@@ -45,89 +45,25 @@ Full-stack developer building websites, web apps, and mobile applications — an
 
 **Web & Mobile**
 
-
-
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-
-
-
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-
-
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-
-
-
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-
-
-
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-
-
-
-
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-
-
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-
-
-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-
-
-
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-
-
-
 ![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white)
-
-
 
 **AI/ML**
 
-
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-
-
-
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-
-
-
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-
-
-
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-
-
-
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-
-
-
-
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-
-
 
 ---
 
@@ -135,6 +71,17 @@ Full-stack developer building websites, web apps, and mobile applications — an
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <h3>Qvend</h3>
+      <p>A storefront and order management platform built for WhatsApp-first vendors. Customers browse, cart, and checkout on their own — orders land in a live dashboard with instant alerts, stock tracking, and customer records. No DMs, no spreadsheets.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      </p>
+      <p><a href="https://qvend.vercel.app">qvend.vercel.app</a></p>
+    </td>
     <td width="50%" valign="top">
       <h3>Primyst Commerce</h3>
       <p>A white-label e-commerce platform for Nigerian businesses. Includes product and variant management, image uploads, Google OAuth, an admin dashboard with Supabase Realtime order notifications, and a full orders pipeline.</p>
@@ -144,6 +91,8 @@ Full-stack developer building websites, web apps, and mobile applications — an
         <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Hairxpert</h3>
       <p>A luxury salon booking platform with Google OAuth, a multi-step booking wizard, and a full admin system. Features Supabase Realtime, Resend email notifications, browser push notifications, and email whitelist access control.</p>
@@ -153,8 +102,6 @@ Full-stack developer building websites, web apps, and mobile applications — an
         <img src="https://img.shields.io/badge/Resend-000000?style=flat-square&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Primyst AI Widget</h3>
       <p>An AI-powered lead capture and customer support agent with keyword-matching intelligence, inline lead capture cards, and real-time sidebar updates. Includes a travel support widget with package browsing, quote calculation, and booking.</p>
@@ -162,15 +109,6 @@ Full-stack developer building websites, web apps, and mobile applications — an
         <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>BLMS</h3>
-      <p>A blockchain-backed library management system for academic use. Dual-write architecture to Supabase and an Ethereum Sepolia smart contract for immutable audit trails.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
-        <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
       </p>
     </td>
   </tr>
@@ -199,15 +137,7 @@ Available for freelance projects, agency partnerships, and contract engagements 
 
 <div align="center">
 
-[
-
-![Primyst Solutions](https://img.shields.io/badge/Hire%20via%20Primyst%20Solutions-000000?style=for-the-badge)
-
-](https://primyst-solutions.vercel.app)
-[
-
-![Email](https://img.shields.io/badge/Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
-
-](mailto:abdullateefqudusleeq@gmail.com)
+[![Primyst Solutions](https://img.shields.io/badge/Hire%20via%20Primyst%20Solutions-000000?style=for-the-badge)](https://primyst-solutions.vercel.app)
+[![Email](https://img.shields.io/badge/Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullateefqudusleeq@gmail.com)
 
 </div>
