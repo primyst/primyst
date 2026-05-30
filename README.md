@@ -10,7 +10,7 @@
   <a href="https://primyst.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logoColor=white" />
   </a>
-  <a href="https://instagram.com/qudus.26" target="_blank">
+  <a href="https://instagram.com/primyst26" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="mailto:abdullateefqudusleeq@gmail.com">
