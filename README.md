@@ -45,13 +45,12 @@ I design and build fast, scalable web and mobile applications that help business
 
 ---
 
-## GitHub
-
-Most of my best work is reflected in the repositories below. You'll find production-ready applications, business websites, automation systems, and full-stack projects built with modern technologies.
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=primyst&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=primyst&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=primyst&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
 </div>
 
