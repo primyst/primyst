@@ -60,7 +60,7 @@ I design and build fast, scalable web and mobile applications that help business
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-primyst--solutions@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:primyst-solutions@gmail.com)
+[![Email](https://img.shields.io/badge/Email-primyst.solutions%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:primyst.solutions@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+234_703_561_2652-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/2347035612652)
 [![Website](https://img.shields.io/badge/Visit-Primyst_Solutions-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://primyst.vercel.app)
 
