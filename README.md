@@ -18,9 +18,14 @@ Sole founder & developer at **[Primyst Solutions](https://primyst.vercel.app)** 
 
 <br/>
 
-## ⚡ What I actually do
+## ⚡ What I do
 
-I take businesses running on chaos — WhatsApp DMs, spreadsheets, memory — and turn them into real systems: storefronts, dashboards, automation, apps. End to end. No agency layers, just me shipping.
+| | |
+|---|---|
+| 🌐 **Websites** | Landing pages, marketing sites, full web apps |
+| 📱 **Mobile Apps** | React Native / Expo, iOS & Android |
+| ⚙️ **Automation** | Custom systems that replace manual work |
+| 🔧 **Full-Stack Builds** | Frontend to backend, one person, shipped |
 
 <br/>
 
@@ -35,7 +40,6 @@ I take businesses running on chaos — WhatsApp DMs, spreadsheets, memory — an
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 </div>
 
@@ -45,22 +49,19 @@ I take businesses running on chaos — WhatsApp DMs, spreadsheets, memory — an
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=primyst&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=primyst&theme=tokyonight&hide_border=true" height="165"/>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=primyst&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
 </div>
 
 <br/>
 
-## 🚀 Let's build something
+## 🚀 Get in touch
 
 <div align="center">
 
-I take on client work — websites, apps, automation systems.
-
-[![Work with me](https://img.shields.io/badge/Work_With_Me-primyst.vercel.app-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://primyst.vercel.app)
+[![Email](https://img.shields.io/badge/primyst--solutions@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:primyst-solutions@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/+234_703_561_2652-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/2347035612652)
+[![Website](https://img.shields.io/badge/primyst.vercel.app-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://primyst.vercel.app)
 
 </div>
 
