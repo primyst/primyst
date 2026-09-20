@@ -1,87 +1,85 @@
-<div align="center">
+# Abdullateef Abdulqudus Akinwumi
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=059669&center=true&vCenter=true&width=650&lines=Full-Stack+Engineer;Founder+%40+Primyst+Solutions;Building+production-ready+software" alt="Typing SVG" />
+**Founder, Primyst Solutions · Full-Stack Developer · Nigeria**
 
-# Hi, I'm Abdulqudus 👋
+I build business websites, web and mobile applications, SaaS products, and digital systems around real business workflows.
 
-**Full-Stack Engineer** and **Founder of [Primyst Solutions](https://primyst.vercel.app)** based in Nigeria 🇳🇬
+**Primyst Solutions** is a Nigeria-based digital studio focused on the idea:
 
-I build modern web applications, mobile apps, and automation systems that solve real business problems. My focus is on performance, scalability, clean architecture, and delivering software that's ready for production.
+> **Website → working business experience.**
 
-<br/>
+The work is not limited to presentation. Projects can include authentication, dashboards, CMS, booking flows, multi-tenancy, commerce, admin systems, automation, and other software workflows where the business actually needs them.
 
-[![Website](https://img.shields.io/badge/Website-Primyst_Solutions-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://primyst.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdulqudus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/primyst26)
-[![Instagram](https://img.shields.io/badge/Instagram-@primyst26-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/primyst26)
+## Primyst Solutions
 
-</div>
+- **Website:** https://primyst.vercel.app
+- **GitHub:** https://github.com/primyst
+- **Email:** primyst.solutions@gmail.com
+- **Business Instagram:** https://instagram.com/primyst.solutions
 
----
+## What Primyst builds
 
-## 🚀 What I Build
-
-| | |
+| Area | Examples |
 |---|---|
-| 🌐 **Business Websites** | Fast marketing sites, landing pages, corporate websites |
-| ⚡ **Web Applications** | Dashboards, portals, booking systems, custom platforms |
-| 📱 **Mobile Apps** | React Native & Expo for Android and iOS |
-| 🤖 **Automation** | Internal tools and workflow automation |
-| 🔧 **Full-Stack Development** | Frontend, backend, database, deployment and maintenance |
+| **Websites** | Business websites, marketing sites, landing pages, content-led experiences |
+| **Web & Mobile Applications** | Custom applications, SaaS products, dashboards and platforms |
+| **Digital Systems** | Booking, commerce, management, admin and workflow systems |
+
+## Selected work
+
+The portfolio at https://primyst.vercel.app/work contains the current case-study catalog, including:
+
+- **Tend** — real-estate property management product concept
+- **Qvend** — multi-tenant commerce software
+- **TravelQ** — travel platform product
+- **Wabilahi Taofiq Travels & Tours** — travel business website
+- **BLMS** — learning management system with Web3 integration
+- **Fenwick Clinic** — healthcare website concept
+- **Aureline Clinic** — aesthetic clinic website concept
+
+The portfolio distinguishes client work, digital products, and concepts rather than presenting every project as client work.
+
+## Engineering focus
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- MongoDB
+- Authentication and authorization
+- Multi-tenant applications
+- CMS and admin systems
+- Booking and commerce workflows
+- API integrations
+- Automation
+- Web3
+
+## Engineering approach
+
+1. Understand the business problem.
+2. Map the workflow behind it.
+3. Design the user experience around that workflow.
+4. Build the required product or system.
+5. Ship and iterate from the actual experience.
+
+The technology supports the product; it is not the product story by itself.
+
+## Professional profile
+
+**Name:** Abdullateef Abdulqudus Akinwumi  
+**Role:** Founder, Primyst Solutions  
+**Location:** Nigeria  
+**Education:** B.Tech (Hons.) Computer Science  
+**Professional affiliation:** Graduate Member, Nigeria Computer Society (GMNCS)
+
+For the canonical professional and company information, see:
+
+- https://primyst.vercel.app/about
+- https://primyst.vercel.app/work
+- https://primyst.vercel.app/insights
+- https://primyst.vercel.app/services
 
 ---
 
-## 🛠 Tech Stack
-
-<div align="center">
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-</div>
-
----
-
-## 💡 Engineering Principles
-
-- Build software for production, not demonstrations.
-- Prioritise performance, accessibility and maintainability.
-- Keep architecture simple and scalable.
-- Focus on solving business problems rather than adding unnecessary features.
-- Continuously learn and adopt modern web technologies.
-
----
-
-## 📌 Current Focus
-
-- Building production-grade web and mobile applications.
-- Exploring AI-powered products and workflow automation.
-- Creating software that is fast, secure and user-focused.
-- Growing **Primyst Solutions** through quality engineering.
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-primyst--solutions@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:primyst-solutions@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-+234_703_561_2652-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/2347035612652)
-[![Website](https://img.shields.io/badge/Visit-Primyst_Solutions-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://primyst.vercel.app)
-
-</div>
-
----
-
-<div align="center">
-
-**B.Tech (Hons.) Computer Science** • **Graduate Member, Nigeria Computer Society (GMNCS)**
-
-*"Build with purpose. Ship with quality."*
-
-</div>
+**Primyst Solutions**  
+*Build with purpose. Ship with quality.*
